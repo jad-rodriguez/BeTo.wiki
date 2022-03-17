@@ -10,8 +10,7 @@
 **Explored options:**
 - Material UI
 - Bootstrap
-- ???
-- ???
+- Tailwind
 
 **Proposed option:**
 XYZ
